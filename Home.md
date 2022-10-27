@@ -1,0 +1,2 @@
+# ski.js wiki
+here you will find insights into the development of ski.js, ski.js' history, an' (hopefully) the eventual documentation of ski.js an' its neat weird bugs that come with every piece of software in the world, :D!
